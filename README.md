@@ -28,6 +28,7 @@
 | :--- | :--- | :--- |
 | **[iot-chat-bot](https://github.com/J-Yong99/iot-chat-bot)** | **IoT AI Agent** — 사내 TechDay 발표 프로젝트. 자연어·음성 의도 추론 기반 스마트홈 제어 및 3D 디지털 트윈 실시간 연동 | `Flutter` `Kafka & REST Proxy` `Home Assistant` `Proxmox` `FastAPI` `Ollama` `MCP` `TIG Stack` |
 | **[hakafka](https://github.com/J-Yong99/hakafka)** | Home Assistant IoT 이벤트 및 Raspberry Pi 32-bit 전력 Throttling 상태 수집 Kafka Consumer 서버 (`dev` 브랜치) | `Spring Boot 3.4` `Java 23` `Spring Kafka` `JPA` `MySQL` `Docker Compose` |
+| **[Moment (capstone-2024-22)](https://github.com/kookmin-sw/capstone-2024-22)** | 음성·감정분석 기반 AI 여행 다이어리 앱 MSA (PM·유일 BE, 창업캠프 우수팀 500만 원 · 캡스톤 인기상) | `Spring Boot` `Spring Cloud` `AWS (EC2/S3/Lambda)` `FCM` `Whisper` |
 | **[EUM-kmu (햇살마을)](https://github.com/EUM-kmu)** | 지역 공동체 시간은행 서비스 모놀리식 → Spring Cloud MSA 전환 팀 프로젝트 | `Spring Boot` `Spring Cloud` `Redis` `MySQL` `Docker` |
 | **[EUM-assignment](https://github.com/J-Yong99/EUM-assignment)** | Spring Cloud MSA 멀티모듈 아키텍처 구현 (Config · Eureka · Member · Order · Status) | `Spring Boot` `Spring Cloud` `Docker Compose` |
 
